@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gold Standard Trophies</title>
+<meta name="claude:search" content="Online shop for a trophy and awards store. Visitors browse categories (cups, medals, plaques, shields, crystal, figurines), filter and search products, add items with custom engraving to a cart and send a quote request. Navy and brass look, mobile-first, like a sports club or awards catalogue.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Source+Sans+3:wght@400;600&display=swap">
+<style>
+:root{--bg:#eef0f4;--card:#fff;--ink:#101a2b;--mute:#586277;--brass:#b8892a;--brass-d:#8a6414;--line:#d5d9e2;--navy:#101a2b;--on-navy:#f3f5f9;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1220;--card:#141e33;--ink:#eef1f7;--mute:#9aa5bd;--brass:#d9aa4a;--brass-d:#e8c572;--line:#27334f;--navy:#060b16}}
+:root[data-theme="dark"]{--bg:#0b1220;--card:#141e33;--ink:#eef1f7;--mute:#9aa5bd;--brass:#d9aa4a;--brass-d:#e8c572;--line:#27334f;--navy:#060b16}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.55 "Source Sans 3",system-ui,sans-serif}
+h1,h2,h3{font-family:"Big Shoulders Display","Arial Narrow",Impact,sans-serif;line-height:1.02;margin:0;letter-spacing:.01em}
+h2{font-size:clamp(30px,6vw,46px);font-weight:900}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--brass);outline-offset:2px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 18px}
+section{padding:54px 0}
+header{position:sticky;top:0;z-index:20;background:var(--navy);color:var(--on-navy);padding-top:env(safe-area-inset-top,0px)}
+.bar{display:flex;align-items:center;gap:14px;height:60px}
+.logo{font:900 24px "Big Shoulders Display",sans-serif;color:var(--on-navy);text-decoration:none;margin-right:auto}
+.logo b{color:var(--brass)}
+nav{display:flex;gap:22px}
+nav a{color:var(--on-navy);text-decoration:none;font-weight:600;opacity:.85}
+nav a:hover{opacity:1;color:var(--brass)}
+.ib{background:none;border:1px solid #ffffff40;color:var(--on-navy);border-radius:8px;min-width:44px;height:40px;padding:0 10px}
+#menu{display:none}
+.badge{background:var(--brass);color:#101a2b;border-radius:99px;padding:0 7px;font-weight:700;margin-left:4px}
+@media(max-width:760px){#menu{display:block}nav{display:none;position:absolute;top:calc(60px + env(safe-area-inset-top,0px));left:0;right:0;background:var(--navy);flex-direction:column;gap:0;padding:6px 18px 14px}nav.open{display:flex}nav a{padding:13px 0;border-bottom:1px solid #ffffff1f}}
+.hero{background:var(--navy);color:var(--on-navy);padding:46px 0 56px}
+.hero .wrap{display:grid;gap:30px;grid-template-columns:1.1fr 1fr;align-items:center}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(44px,9vw,84px);font-weight:900}
+.hero p{max-width:46ch;color:#c4cbdb;font-size:18px}
+.btn{display:inline-block;background:var(--brass);color:#101a2b;border:0;border-radius:8px;padding:12px 20px;font-weight:700;text-decoration:none}
+.btn:hover{background:#d4a43f}
+.btn.ghost{background:none;border:1px solid #ffffff55;color:var(--on-navy);margin-left:8px}
+.plate{background:linear-gradient(135deg,#e6c76f,#b8892a 55%,#d9b254);border-radius:10px;padding:28px 16px;text-align:center;color:#2a1d05;box-shadow:inset 0 0 0 4px #00000022,inset 0 0 0 6px #ffffff55}
+.plate small{display:block;font-weight:700;letter-spacing:.14em;font-size:12px}
+.plate output{display:block;font:900 clamp(26px,5.5vw,42px)/1.1 "Big Shoulders Display",sans-serif;margin:8px 0;word-break:break-word;min-height:1.1em}
+.try label{display:block;margin:14px 0 6px;color:#c4cbdb;font-size:14px}
+.try input{width:100%;padding:12px;border-radius:8px;border:1px solid #ffffff44;background:#ffffff14;color:#fff}
+.cats{display:grid;gap:14px;grid-template-columns:repeat(4,1fr);margin-top:22px}
+@media(max-width:900px){.cats{grid-template-columns:repeat(2,1fr)}}
+.cat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 14px;text-align:left;display:flex;flex-direction:column;gap:6px}
+.cat:hover{border-color:var(--brass)}
+.cat .e{font-size:38px}
+.cat h3{font-size:24px;font-weight:700}
+.cat span{color:var(--mute);font-size:14px}
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0}
+.tools input,.tools select{padding:11px 12px;border-radius:8px;border:1px solid var(--line);background:var(--card);flex:1 1 180px;min-width:0}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;scrollbar-width:none}
+.chip{white-space:nowrap;background:var(--card);border:1px solid var(--line);border-radius:99px;padding:8px 16px}
+.chip[aria-pressed=true]{background:var(--navy);color:var(--on-navy);border-color:var(--navy)}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
+.p{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.p .img{font-size:70px;text-align:center;padding:22px 0;background:linear-gradient(180deg,#d9dde6,#eceef3)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .p .img{background:linear-gradient(180deg,#1d2a47,#16213a)}}
+.p .b{padding:14px;display:flex;flex-direction:column;gap:6px;flex:1}
+.p h3{font-size:24px;font-weight:700}
+.p .c{color:var(--mute);font-size:14px}
+.p .row{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.price{font-weight:700;font-size:18px}
+.add{background:var(--navy);color:var(--on-navy);border:0;border-radius:8px;padding:9px 14px;font-weight:600}
+.add:hover{background:var(--brass-d)}
+.p input{padding:9px;border-radius:8px;border:1px solid var(--line);background:var(--bg);width:100%}
+.empty{padding:40px;text-align:center;color:var(--mute)}
+.feat{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.feat div{border-left:4px solid var(--brass);padding:4px 14px}
+.feat h3{font-size:24px}.feat p{margin:4px 0 0;color:var(--mute)}
+.alt{background:var(--card);border-block:1px solid var(--line)}
+.quotes{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+blockquote{margin:0;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:18px}
+blockquote footer{color:var(--mute);margin-top:8px;font-size:14px}
+form.q{display:grid;gap:12px;max-width:620px}
+form.q input,form.q select,form.q textarea{padding:12px;border-radius:8px;border:1px solid var(--line);background:var(--card);width:100%}
+.ok{background:#1f7a4a22;border:1px solid #1f7a4a;border-radius:8px;padding:12px;margin-top:12px}
+footer.f{background:var(--navy);color:#c4cbdb;padding:34px 0 40px}
+footer.f a{color:var(--brass)}
+#drawer{position:fixed;inset:0 0 0 auto;width:min(420px,100%);background:var(--card);z-index:40;transform:translateX(105%);transition:transform .25s;display:flex;flex-direction:column;padding:calc(14px + env(safe-area-inset-top,0px)) 16px calc(16px + env(safe-area-inset-bottom,0px));box-shadow:-8px 0 30px #0006}
+#drawer.open{transform:none}
+#scrim{position:fixed;inset:0;background:#0007;z-index:30;display:none}
+#scrim.open{display:block}
+.ci{display:grid;grid-template-columns:44px 1fr auto;gap:10px;padding:12px 0;border-bottom:1px solid var(--line);align-items:center}
+.ci .e{font-size:32px}
+.ci small{color:var(--mute);display:block}
+.qty{display:flex;align-items:center;gap:6px;margin-top:4px}
+.qty button{width:30px;height:30px;border-radius:6px;border:1px solid var(--line);background:var(--bg)}
+#items{flex:1;overflow-y:auto}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="logo" href="#top">GOLD <b>STANDARD</b></a>
+<nav id="nav" aria-label="Main"><a href="#categories">Categories</a><a href="#shop">Shop</a><a href="#why">Why us</a><a href="#reviews">Reviews</a><a href="#quote">Get a quote</a></nav>
+<button class="ib" id="theme" aria-label="Toggle dark mode">◐</button>
+<button class="ib" id="cartBtn" aria-label="Open cart">Cart<span class="badge" id="count">0</span></button>
+<button class="ib" id="menu" aria-label="Menu" aria-expanded="false">☰</button>
+</div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+<div>
+<h1>Awards worth winning.</h1>
+<p>Cups, medals, plaques and crystal for schools, clubs and companies. Engraved in-house, ready in 3 days.</p>
+<p><a class="btn" href="#shop">Shop trophies</a><a class="btn ghost" href="#quote">Bulk quote</a></p>
+</div>
+<div class="try">
+<div class="plate" aria-live="polite"><small>CHAMPION</small><output id="pv">Your Name Here</output><small id="pv2">ANNUAL SPORTS DAY 2026</small></div>
+<label for="pn">Type a name to preview the engraving</label>
+<input id="pn" maxlength="28" placeholder="e.g. Aarav Mehta" autocomplete="off">
+</div>
+</div></div>
+
+<section id="categories"><div class="wrap">
+<h2>Browse by category</h2>
+<div class="cats" id="cats"></div>
+</div></section>
+
+<section id="shop" class="alt"><div class="wrap">
+<h2>The collection</h2>
+<div class="tools">
+<input id="s" type="search" placeholder="Search trophies, e.g. cricket" aria-label="Search products">
+<select id="sort" aria-label="Sort"><option value="">Featured</option><option value="lo">Price: low to high</option><option value="hi">Price: high to low</option><option value="az">Name A–Z</option></select>
+</div>
+<div class="chips" id="chips" role="group" aria-label="Filter by category"></div>
+<div class="grid" id="grid" style="margin-top:16px"></div>
+</div></section>
+
+<section id="why"><div class="wrap">
+<h2>Why clubs order from us</h2>
+<div class="feat" style="margin-top:22px">
+<div><h3>Free engraving</h3><p>Names, dates and logos on every order, no setup fee.</p></div>
+<div><h3>3-day turnaround</h3><p>Rush orders for tournaments ship in 24 hours.</p></div>
+<div><h3>Bulk pricing</h3><p>Save up to 30% on orders of 25 or more.</p></div>
+<div><h3>Delivered across India</h3><p>Tracked, padded packaging. Broken in transit? We replace it free.</p></div>
+</div></section>
+
+<section id="reviews" class="alt"><div class="wrap">
+<h2>What customers say</h2>
+<div class="quotes" style="margin-top:22px">
+<blockquote>We ordered 60 medals for our annual meet. Every name was spelled right and they arrived early.<footer>Meera K., school sports coordinator</footer></blockquote>
+<blockquote>The crystal awards looked far more expensive than they were. Our directors loved them.<footer>Rohan D., HR manager</footer></blockquote>
+<blockquote>Easy to get a quote on WhatsApp and the cricket cups were perfect.<footer>Imran S., club secretary</footer></blockquote>
+</div></div></section>
+
+<section id="quote"><div class="wrap">
+<h2>Request a bulk quote</h2>
+<p style="color:var(--mute)">Tell us what you need. We reply within one working day.</p>
+<form class="q" id="qf">
+<input name="n" required placeholder="Your name" aria-label="Your name" autocomplete="name">
+<input name="p" required type="tel" placeholder="Phone number" aria-label="Phone number" autocomplete="tel">
+<select name="c" aria-label="Category"></select>
+<textarea name="m" rows="4" placeholder="Quantity, event date, engraving details" aria-label="Details"></textarea>
+<button class="btn" type="submit">Send request</button>
+</form>
+<div class="ok" id="ok" hidden>Thanks! We’ve got your request and will call you within one working day.</div>
+</div></section>
+</main>
+
+<footer class="f"><div class="wrap">
+<h3 style="color:#fff;font-size:26px">GOLD STANDARD TROPHIES</h3>
+<p>Shop open Mon–Sat, 10am to 8pm.<br>Orders and quotes: <a href="#quote">use the quote form</a></p>
+<small>© 2026 Gold Standard Trophies</small>
+</div></footer>
+
+<div id="scrim"></div>
+<aside id="drawer" aria-label="Cart" aria-hidden="true">
+<div style="display:flex;justify-content:space-between;align-items:center"><h2 style="font-size:34px">Your cart</h2><button class="ib" id="close" style="color:var(--ink);border-color:var(--line)" aria-label="Close cart">✕</button></div>
+<div id="items"></div>
+<div><div style="display:flex;justify-content:space-between;font-weight:700;font-size:20px;margin:12px 0"><span>Total</span><span id="tot">₹0</span></div>
+<button class="btn" style="width:100%" id="co">Request order</button>
+<div class="ok" id="cok" hidden>Order request noted. We’ll call to confirm engraving and payment.</div></div>
+</aside>
+
+<script>
+const CATS=[["Cups","🏆","Classic winner cups"],["Medals","🥇","Gold, silver, bronze"],["Plaques","🪧","Wood and metal plates"],["Shields","🛡️","Team and school shields"],["Crystal","💎","Corporate awards"],["Figurines","🏅","Sport and star figures"],["Cricket","🏏","Bats, stumps, cups"],["Custom","✨","Your design, your logo"]];
+const P=[
+["Champion Cup 12\"","Cups","🏆",1450],["Grand Cup with Lid 18\"","Cups","🏆",2900],["Mini Winner Cup 7\"","Cups","🏆",490],
+["Gold Medal, 50mm","Medals","🥇",85],["Silver Medal, 50mm","Medals","🥈",75],["Bronze Medal, 50mm","Medals","🥉",65],
+["Walnut Plaque 10x8","Plaques","🪧",980],["Brass Plate Plaque","Plaques","🪧",1350],
+["Team Shield, Large","Shields","🛡️",1850],["School House Shield","Shields","🛡️",1250],
+["Crystal Pillar Award","Crystal","💎",2200],["Diamond Crystal Block","Crystal","💎",3400],
+["Football Star Figurine","Figurines","⚽",890],["Runner Figurine","Figurines","🏃",780],
+["Cricket Bat Trophy","Cricket","🏏",1150],["Stumps and Ball Cup","Cricket","🏏",1650],
+["Custom Logo Award","Custom","✨",2600],["Custom Photo Plaque","Custom","✨",1700]];
+const $=s=>document.querySelector(s),inr=n=>"₹"+n.toLocaleString("en-IN");
+let cat="All",cart=[];
+try{cart=JSON.parse(localStorage.getItem("gst-cart")||"[]")}catch(e){}
+const save=()=>{try{localStorage.setItem("gst-cart",JSON.stringify(cart))}catch(e){}};
+$("#cats").innerHTML=CATS.map(c=>`<button class="cat" data-c="${c[0]}"><span class="e">${c[1]}</span><h3>${c[0]}</h3><span>${c[2]}</span></button>`).join("");
+$("#chips").innerHTML=["All",...CATS.map(c=>c[0])].map(c=>`<button class="chip" data-c="${c}" aria-pressed="${c==="All"}">${c}</button>`).join("");
+$("select[name=c]").innerHTML=CATS.map(c=>`<option>${c[0]}</option>`).join("");
+function render(){
+  const q=$("#s").value.toLowerCase().trim(),so=$("#sort").value;
+  let l=P.map((p,i)=>({p,i})).filter(({p})=>(cat==="All"||p[1]===cat)&&(p[0]+" "+p[1]).toLowerCase().includes(q));
+  if(so==="lo")l.sort((a,b)=>a.p[3]-b.p[3]);if(so==="hi")l.sort((a,b)=>b.p[3]-a.p[3]);if(so==="az")l.sort((a,b)=>a.p[0].localeCompare(b.p[0]));
+  $("#grid").innerHTML=l.length?l.map(({p,i})=>`<article class="p"><div class="img" aria-hidden="true">${p[2]}</div><div class="b"><h3>${p[0]}</h3><div class="c">${p[1]}</div><input id="e${i}" maxlength="40" placeholder="Engraving text (free)" aria-label="Engraving text for ${p[0]}"><div class="row"><span class="price">${inr(p[3])}</span><button class="add" data-i="${i}">Add to cart</button></div></div></article>`).join(""):`<div class="empty">No trophies match. Try another word or category.</div>`;
+  document.querySelectorAll(".chip").forEach(b=>b.setAttribute("aria-pressed",b.dataset.c===cat));
+}
+function setCat(c){cat=c;render()}
+$("#cats").onclick=e=>{const b=e.target.closest("[data-c]");if(b){setCat(b.dataset.c);$("#shop").scrollIntoView()}};
+$("#chips").onclick=e=>{const b=e.target.closest("[data-c]");if(b)setCat(b.dataset.c)};
+$("#s").oninput=render;$("#sort").onchange=render;
+$("#grid").onclick=e=>{const b=e.target.closest(".add");if(!b)return;const i=+b.dataset.i,t=$("#e"+i).value.trim(),x=cart.find(c=>c.i===i&&c.t===t);x?x.q++:cart.push({i,t,q:1});save();drawCart();b.textContent="Added ✓";setTimeout(()=>b.textContent="Add to cart",1200)};
+function drawCart(){
+  const n=cart.reduce((a,c)=>a+c.q,0),tot=cart.reduce((a,c)=>a+c.q*P[c.i][3],0);
+  $("#count").textContent=n;$("#tot").textContent=inr(tot);$("#cok").hidden=true;
+  $("#items").innerHTML=cart.length?cart.map((c,k)=>`<div class="ci"><span class="e">${P[c.i][2]}</span><div><strong>${P[c.i][0]}</strong><small>${c.t?"Engraving: "+c.t.replace(/</g,"&lt;"):"No engraving"}</small><div class="qty"><button data-k="${k}" data-d="-1" aria-label="Decrease">−</button>${c.q}<button data-k="${k}" data-d="1" aria-label="Increase">+</button></div></div><strong>${inr(c.q*P[c.i][3])}</strong></div>`).join(""):`<div class="empty">Your cart is empty. Add a trophy to get started.</div>`;
+}
+$("#items").onclick=e=>{const b=e.target.closest("[data-k]");if(!b)return;const c=cart[+b.dataset.k];c.q+=+b.dataset.d;if(c.q<1)cart.splice(+b.dataset.k,1);save();drawCart()};
+$("#co").onclick=()=>{if(cart.length)$("#cok").hidden=false};
+const dr=$("#drawer");
+function tog(o){dr.classList.toggle("open",o);$("#scrim").classList.toggle("open",o);dr.setAttribute("aria-hidden",!o)}
+$("#cartBtn").onclick=()=>tog(true);$("#close").onclick=()=>tog(false);$("#scrim").onclick=()=>tog(false);
+document.onkeydown=e=>{if(e.key==="Escape")tog(false)};
+$("#menu").onclick=()=>{const o=$("#nav").classList.toggle("open");$("#menu").setAttribute("aria-expanded",o)};
+$("#nav").onclick=()=>$("#nav").classList.remove("open");
+$("#pn").oninput=e=>{$("#pv").textContent=e.target.value||"Your Name Here"};
+$("#theme").onclick=()=>{const r=document.documentElement,d=r.dataset.theme?r.dataset.theme==="dark":matchMedia("(prefers-color-scheme:dark)").matches;r.dataset.theme=d?"light":"dark"};
+$("#qf").onsubmit=e=>{e.preventDefault();$("#ok").hidden=false;e.target.reset()};
+render();drawCart();
+</script>
+</body>
+</html>
